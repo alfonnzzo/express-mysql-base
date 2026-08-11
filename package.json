@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.23.3",
+    "sequelize": "^6.37.8"
+  },
+  "type": "module",
+  "name": "crud-tasks",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node app.js"
+  }
+}
